@@ -1,6 +1,10 @@
 Version history
 ===============
 
+24.1 (2026-12-03):
+
+- changed: improved content type filter options for group river widget
+
 24.0 (2026-11-12):
 
 - changed: minimal Elgg version to 7.0

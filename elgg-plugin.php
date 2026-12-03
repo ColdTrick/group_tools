@@ -29,7 +29,7 @@ require_once(dirname(__FILE__) . '/lib/functions.php');
 
 return [
 	'plugin' => [
-		'version' => '24.0',
+		'version' => '24.1',
 		'dependencies' => [
 			'groups' => [
 				'position' => 'after',
